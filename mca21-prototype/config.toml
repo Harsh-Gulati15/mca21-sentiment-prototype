@@ -1,0 +1,6 @@
+# config.toml
+[server]
+runOnSave = true
+
+[global]
+dataFrameSerialization = "legacy"
